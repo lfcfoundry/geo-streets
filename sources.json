@@ -1,0 +1,286 @@
+{
+ "source": "U.S. Census Bureau, TIGER/Line 2025: All Roads and Primary and Secondary Roads. For counties 19171 and 32013, the All Lines files.",
+ "link": "https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html",
+ "files": {
+  "01.geot": {
+   "place": "Alabama",
+   "bytes": 4674996,
+   "sha256": "03c6fa667e223a06ddc69a0f69d903bdc58818543a92bc42fead9c9bb140992e"
+  },
+  "02.geot": {
+   "place": "Alaska",
+   "bytes": 824072,
+   "sha256": "c10fa564d8f92c092db68a28f64714e25b76c5e8553ec2dfa07c6cdbf6730f1d"
+  },
+  "04.geot": {
+   "place": "Arizona",
+   "bytes": 6088242,
+   "sha256": "ece173f5f4017aec2dc3dbdb2bc843989bf180a59f1adf1b6575fab178020213"
+  },
+  "05.geot": {
+   "place": "Arkansas",
+   "bytes": 4066001,
+   "sha256": "663844caf80d09752aa581b4ad17bb36519a181974bfe4524d22904c6c66ecb8"
+  },
+  "06.geot": {
+   "place": "California",
+   "bytes": 15505017,
+   "sha256": "7409e183e195ea09f2ae4c0382512ea7f6c75d014b9295033ac88921be20fb3a"
+  },
+  "08.geot": {
+   "place": "Colorado",
+   "bytes": 4927173,
+   "sha256": "a2f3bd857618be886a3f2b85cedeb8cba834f48704481464dc4d456bd1efb56c"
+  },
+  "09.geot": {
+   "place": "Connecticut",
+   "bytes": 1324714,
+   "sha256": "e55a9fd7893f2bc477960598e025fc0c66480a15a023450d3344cb5e437ca8a6"
+  },
+  "10.geot": {
+   "place": "Delaware",
+   "bytes": 408175,
+   "sha256": "ccee16c96fbcb08964b7781756eaddff48893c18dcd8ea4d70a56d0da409dc3e"
+  },
+  "11.geot": {
+   "place": "Washington DC",
+   "bytes": 50931,
+   "sha256": "3305c1cd90ce0a9f38e6d8633bac2e324688553588a19b30bc87ca0f97f36ff3"
+  },
+  "12.geot": {
+   "place": "Florida",
+   "bytes": 7714130,
+   "sha256": "132c2a82e2591342d8cc76170e5f1a2dc8ceb73501670d267274d8ed560cfa72"
+  },
+  "13.geot": {
+   "place": "Georgia",
+   "bytes": 6652659,
+   "sha256": "cf507ce54bee9094a83ac02b8661eb5e4e93f00e3dd74da33837b6454b0638a5"
+  },
+  "15.geot": {
+   "place": "Hawaii",
+   "bytes": 477223,
+   "sha256": "dddfbd8ed4f63a7ab2060ef8ba8b3c45dcd8db079f091d1832eb810ade834088"
+  },
+  "16.geot": {
+   "place": "Idaho",
+   "bytes": 4817035,
+   "sha256": "eece99c5580e66ea108f32a7ac302f26819cf96a39b1f1a8f41d6f1002777399"
+  },
+  "17.geot": {
+   "place": "Illinois",
+   "bytes": 4506190,
+   "sha256": "8eafa882529ee101383828e5c8503ce46501516205e8e07d13a2a48cd1132140"
+  },
+  "18.geot": {
+   "place": "Indiana",
+   "bytes": 3569805,
+   "sha256": "b2b9d42b4ea732ece4c2d1cabc86d10942aa21c1dbc164c8a4d34f8710d8432b"
+  },
+  "19.geot": {
+   "place": "Iowa",
+   "bytes": 2307581,
+   "sha256": "a561d23cb82524acb6afacbce67feca7e32bc4f625ca274dbaa52b38429fdf77"
+  },
+  "20.geot": {
+   "place": "Kansas",
+   "bytes": 2878755,
+   "sha256": "b8dba0ab3ac88abf0d132d4c2e76675730a9ea668427914839bc728e646de6ff"
+  },
+  "21.geot": {
+   "place": "Kentucky",
+   "bytes": 3975819,
+   "sha256": "0b31c0d2e660c7b767aeb95f95ad5150635b7b3452b28a6b053e6bb8bfd5bbec"
+  },
+  "22.geot": {
+   "place": "Louisiana",
+   "bytes": 3122069,
+   "sha256": "58ffa0805df13851b9b30ce080ee26c456c5b73da23f1684c7e7b2d921a34a28"
+  },
+  "23.geot": {
+   "place": "Maine",
+   "bytes": 2036960,
+   "sha256": "2ca94c6c68ba8f434d49c37aeaab26c89513233a83c48a0d1bcce970d87c7f2c"
+  },
+  "24.geot": {
+   "place": "Maryland",
+   "bytes": 2557300,
+   "sha256": "286cad43cfb6dee042bad666beee9278de2222d36f25216afaa5b1bccd61ee78"
+  },
+  "25.geot": {
+   "place": "Massachusetts",
+   "bytes": 2549351,
+   "sha256": "1f8d9f3c89ec2cc0da7ca70552c40fdeede473dd1b2cade855513bd78a2294d8"
+  },
+  "26.geot": {
+   "place": "Michigan",
+   "bytes": 4987256,
+   "sha256": "d04ce20c832f6cbcc0d069dff6c7487d06e38dc64ad145167a28a7aa0c41b327"
+  },
+  "27.geot": {
+   "place": "Minnesota",
+   "bytes": 4223813,
+   "sha256": "83828f118cc27d4237d8749e91a02e63ddd8aea6657e2d66211d226f761acbb1"
+  },
+  "28.geot": {
+   "place": "Mississippi",
+   "bytes": 3904455,
+   "sha256": "45798251784a5afe85247c6e6b8e691a865ff97d35152ec8c16af2f6b2bf5838"
+  },
+  "29.geot": {
+   "place": "Missouri",
+   "bytes": 6484425,
+   "sha256": "1f11fbe7030a97d55f16047fb6a8be86f96204947eaf51c278fee085d35802d4"
+  },
+  "30.geot": {
+   "place": "Montana",
+   "bytes": 5295116,
+   "sha256": "d8f50b62fd7f6a8186875fecb5a962d5b4e1ca5837c1e20939f9bb41590525e1"
+  },
+  "31.geot": {
+   "place": "Nebraska",
+   "bytes": 2461346,
+   "sha256": "98fca845cb21ecd00317cf18db2742ddaedb334447f4ec6bfef8933cc0916c46"
+  },
+  "32.geot": {
+   "place": "Nevada",
+   "bytes": 3271078,
+   "sha256": "3625368326ee1a54f3107bf1f8ea2fa9e361cbefee69d3a75e7252839ff6fde8"
+  },
+  "33.geot": {
+   "place": "New Hampshire",
+   "bytes": 1163031,
+   "sha256": "425ae4fb94a118169f7f9971fb72fb95d40d63ce18e46f64e8366023d655cd91"
+  },
+  "34.geot": {
+   "place": "New Jersey",
+   "bytes": 2175473,
+   "sha256": "a80399febc8499b2f3359130bda4661a6512b13c8f4d6e76c3a3f3bb8ae0137c"
+  },
+  "35.geot": {
+   "place": "New Mexico",
+   "bytes": 4991243,
+   "sha256": "2f4e22bba2bb7fcee2ff981c8fd6c0d673513e502baa561ec7b2c0377ce17a68"
+  },
+  "36.geot": {
+   "place": "New York",
+   "bytes": 5162028,
+   "sha256": "a89c480903119d1c6d6ffd83a4217f1c9ae2d580e4a87ab473685de6da08bf86"
+  },
+  "37.geot": {
+   "place": "North Carolina",
+   "bytes": 7182837,
+   "sha256": "58b63cc0afdaacecc7a35628ce497e2d19aa29201025359cc3642e646a5a4df7"
+  },
+  "38.geot": {
+   "place": "North Dakota",
+   "bytes": 2433954,
+   "sha256": "7208970c6b0cdd4bf0290e5b4771e57925c9586bba6a34dbf698b867d49cc5d4"
+  },
+  "39.geot": {
+   "place": "Ohio",
+   "bytes": 4900670,
+   "sha256": "8526342bb8b5b71a004f823571c68d993a5ac45cb32781069c8d771eb51b1676"
+  },
+  "40.geot": {
+   "place": "Oklahoma",
+   "bytes": 4613640,
+   "sha256": "26b8304fb47ac39f78ed2a7e5b4a0b4ae843956c9d08468a52ae65c0f1a711a9"
+  },
+  "41.geot": {
+   "place": "Oregon",
+   "bytes": 8286213,
+   "sha256": "ce469054eb00e127c59941cd52bcc9a08d53fce4f13bf48b1e550ff9dc8f3904"
+  },
+  "42.geot": {
+   "place": "Pennsylvania",
+   "bytes": 7177773,
+   "sha256": "77fac424c28f1f8aa8b3f758293af365f65b2c7f8e6e4f8ab7fe4203477d28d9"
+  },
+  "44.geot": {
+   "place": "Rhode Island",
+   "bytes": 371492,
+   "sha256": "6e0004700ce67be7c61fb61fe772c3550d294f4d95fcaa956c289a224b30f5fb"
+  },
+  "45.geot": {
+   "place": "South Carolina",
+   "bytes": 3801317,
+   "sha256": "a8b3a719fd8c4fdae017ed1b4292a7c2e6c21756ea4fd935621ab1fb4817605c"
+  },
+  "46.geot": {
+   "place": "South Dakota",
+   "bytes": 1356018,
+   "sha256": "aa5c3680b18553b1e5bb0622a38490de40a7b2b0ff932c4e2ae60047eeb6982d"
+  },
+  "47.geot": {
+   "place": "Tennessee",
+   "bytes": 5374514,
+   "sha256": "8f6977999ddf3c2dfad9f301877e4da469be02fff16bad0bfdb966c8928fbc51"
+  },
+  "48.geot": {
+   "place": "Texas",
+   "bytes": 18849394,
+   "sha256": "0790f14f8016bd6b580085d5f7c28adade08ca7effd57d037fe00325fdccfd58"
+  },
+  "49.geot": {
+   "place": "Utah",
+   "bytes": 4521642,
+   "sha256": "42244d532e35b1b15553646cd3a2a0ccdd7ddb8a54eebe73362e0ba542ed4dcf"
+  },
+  "50.geot": {
+   "place": "Vermont",
+   "bytes": 861615,
+   "sha256": "1bec55c8d35d7bf18a7c16ab9318e0c881cfd3ebc3f6ebfa9b2ae255183a74d9"
+  },
+  "51.geot": {
+   "place": "Virginia",
+   "bytes": 8507967,
+   "sha256": "2c33f3c2cfcc7098f42d2711a673016274582de3a3f8c531c1784f788c72a814"
+  },
+  "53.geot": {
+   "place": "Washington",
+   "bytes": 5844131,
+   "sha256": "ae3400cad36c008e12fe01e9b89e63264353c37bcce829ca0bcf676f6ad65344"
+  },
+  "54.geot": {
+   "place": "West Virginia",
+   "bytes": 3567643,
+   "sha256": "58fa1b5bef7e3a0622e75e0ea0ecd89fb23ecac67117a6da8bd48792d64ec7d1"
+  },
+  "55.geot": {
+   "place": "Wisconsin",
+   "bytes": 3800938,
+   "sha256": "bcf50b02bfc24069bd915f894a2ea1606a2e091088a295608f98f610e78e2165"
+  },
+  "56.geot": {
+   "place": "Wyoming",
+   "bytes": 3722383,
+   "sha256": "305822ccb49d76e6e74497f716a5eadd69e4523a1268419314be710da6a3d462"
+  },
+  "60.geot": {
+   "place": "American Samoa",
+   "bytes": 16549,
+   "sha256": "626368251d72b41bc2a62ddb8ff623a74761506b462345f1bdaa77a1f42188d3"
+  },
+  "66.geot": {
+   "place": "Guam",
+   "bytes": 92459,
+   "sha256": "e450fae4b5992e3a619179be963677783346d297273edea16476f9aae5ec8c49"
+  },
+  "69.geot": {
+   "place": "Northern Mariana Islands",
+   "bytes": 35823,
+   "sha256": "e40a9c7319dd4164883d089130635cae98e54781ca9ed73fefb3a33f9978f660"
+  },
+  "72.geot": {
+   "place": "Puerto Rico",
+   "bytes": 1615015,
+   "sha256": "c16d39605762116d7ef6d218feca91560d575a605eb5436f32b9d65d14b5766c"
+  },
+  "78.geot": {
+   "place": "US Virgin Islands",
+   "bytes": 99781,
+   "sha256": "3a1e1e84378f2d08e109294e6ef647f216bbabaf7d319b2156651163f4fedb2c"
+  }
+ }
+}
